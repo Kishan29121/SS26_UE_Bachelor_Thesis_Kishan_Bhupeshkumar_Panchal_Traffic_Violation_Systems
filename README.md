@@ -40,6 +40,11 @@ Provides annotations for:
 * Time of day
 * Scene attributes
 
+Dataset Link:
+
+https://www.kaggle.com/datasets/solesensei/solesensei_bdd100k
+
+
 ### UA-DETRAC
 
 Used for trajectory-based behavioral analysis.
@@ -50,6 +55,10 @@ Provides:
 * Vehicle positions
 * Motion trajectories
 * Temporal movement patterns
+
+Dataset Link:
+
+https://www.kaggle.com/datasets/bratjay/ua-detrac-orig
 
 ---
 
