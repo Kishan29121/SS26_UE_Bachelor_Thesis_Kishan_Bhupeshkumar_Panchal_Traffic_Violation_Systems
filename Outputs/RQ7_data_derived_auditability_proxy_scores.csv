@@ -1,0 +1,3 @@
+System,Complete evidence package (%),Reproducible reasoning trace (%),Mean evidence score (0-1),Avg. reconstruction burden proxy
+Baseline-V category-only,25.34,0.0,0.19942340616230564,0.8005765938376944
+Hybrid-VR+NLG rule trace,20.78,100.0,0.6454361718019214,0.3545638281980787

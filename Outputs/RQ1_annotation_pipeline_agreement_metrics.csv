@@ -1,0 +1,21 @@
+Strategy,Class,TP,FP,FN,TN,Precision,Recall,F1,Support
+Baseline-V (category only),RL proxy,677.0,4931.0,0.0,4392.0,0.12072039942938659,1.0,0.2154335719968178,0.0
+Baseline-V (category only),LC proxy,9154.0,286.0,0.0,560.0,0.9697033898305085,1.0,0.9846186942024309,0.0
+Baseline-V (category only),SS proxy,0.0,0.0,0.0,10000.0,0.0,0.0,0.0,0.0
+Baseline-V (category only),Any proxy,9199.0,437.0,0.0,364.0,0.9546492320464923,1.0,0.9767985134058933,0.0
+Baseline-V (category only),Macro over RL/LC/SS,,,,,,,0.4000174220664163,
+Baseline-VT (attribute filter),RL proxy,677.0,2066.0,0.0,7257.0,0.24681006197593874,1.0,0.395906432748538,0.0
+Baseline-VT (attribute filter),LC proxy,9154.0,0.0,0.0,846.0,1.0,1.0,1.0,0.0
+Baseline-VT (attribute filter),SS proxy,0.0,0.0,0.0,10000.0,0.0,0.0,0.0,0.0
+Baseline-VT (attribute filter),Any proxy,9199.0,160.0,0.0,641.0,0.9829041564269687,1.0,0.9913783812910874,0.0
+Baseline-VT (attribute filter),Macro over RL/LC/SS,,,,,,,0.46530214424951266,
+Hybrid-VR (spatial rule),RL proxy,677.0,9.0,0.0,9314.0,0.9868804664723032,1.0,0.9933969185619956,0.0
+Hybrid-VR (spatial rule),LC proxy,9154.0,0.0,0.0,846.0,1.0,1.0,1.0,0.0
+Hybrid-VR (spatial rule),SS proxy,0.0,0.0,0.0,10000.0,0.0,0.0,0.0,0.0
+Hybrid-VR (spatial rule),Any proxy,9199.0,1.0,0.0,800.0,0.9998913043478261,1.0,0.9999456492200663,0.0
+Hybrid-VR (spatial rule),Macro over RL/LC/SS,,,,,,,0.6644656395206652,
+Hybrid-VR+NLG,RL proxy,677.0,9.0,0.0,9314.0,0.9868804664723032,1.0,0.9933969185619956,0.0
+Hybrid-VR+NLG,LC proxy,9154.0,0.0,0.0,846.0,1.0,1.0,1.0,0.0
+Hybrid-VR+NLG,SS proxy,0.0,0.0,0.0,10000.0,0.0,0.0,0.0,0.0
+Hybrid-VR+NLG,Any proxy,9199.0,1.0,0.0,800.0,0.9998913043478261,1.0,0.9999456492200663,0.0
+Hybrid-VR+NLG,Macro over RL/LC/SS,,,,,,,0.6644656395206652,

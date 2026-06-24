@@ -1,0 +1,16 @@
+Domain,Strategy,Frames,RL_support,LC_support,SS_support,MacroF1_available_classes
+Domain A: city day reference,Baseline-V,1179,3,1074,0,0.50736776408176
+Domain A: city day reference,Baseline-VT,1179,3,1074,0,0.5714285714285714
+Domain A: city day reference,Hybrid-VR,1179,3,1074,0,1.0
+Domain B: dashcam-like day proxy,Baseline-V,2152,30,2009,0,0.5502989306364834
+Domain B: dashcam-like day proxy,Baseline-VT,2152,30,2009,0,0.6507537688442211
+Domain B: dashcam-like day proxy,Hybrid-VR,2152,30,2009,0,1.0
+Domain C: night,Baseline-V,3929,385,3486,0,0.6211436276056376
+Domain C: night,Baseline-VT,3929,385,3486,0,0.6959287531806616
+Domain C: night,Hybrid-VR,3929,385,3486,0,0.9948586118251928
+Domain D: dense city/intersection proxy,Baseline-V,1888,204,1788,0,0.5889567547928832
+Domain D: dense city/intersection proxy,Baseline-VT,1888,204,1788,0,0.7156448202959831
+Domain D: dense city/intersection proxy,Hybrid-VR,1888,204,1788,0,1.0
+Other annotated context,Baseline-V,852,55,797,0,0.6060598064420469
+Other annotated context,Baseline-VT,852,55,797,0,0.7052238805970149
+Other annotated context,Hybrid-VR,852,55,797,0,0.9954954954954955

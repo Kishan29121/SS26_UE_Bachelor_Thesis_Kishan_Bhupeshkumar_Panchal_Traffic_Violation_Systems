@@ -1,0 +1,5 @@
+Error type,Count
+Missing timestamp,8043
+Ambiguous/missing entity,1
+Annotation contradiction,177
+Incomplete slots,937

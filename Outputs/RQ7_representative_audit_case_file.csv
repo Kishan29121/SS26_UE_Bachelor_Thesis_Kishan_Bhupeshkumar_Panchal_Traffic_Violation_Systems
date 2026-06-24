@@ -1,0 +1,2 @@
+Frame,Weather,Scene,Time of day,Vehicle count,Traffic lights,Solid lanes,Stop signs,Rule trace,Explanation
+b1c66a42-6f7d68ca.jpg,overcast,city street,daytime,20,7,10,0,Hybrid-VR deterministic annotation rule fired,"A proxy traffic-violation case is generated from structured annotation evidence. This is an auditability case-file, not a legal adjudication."

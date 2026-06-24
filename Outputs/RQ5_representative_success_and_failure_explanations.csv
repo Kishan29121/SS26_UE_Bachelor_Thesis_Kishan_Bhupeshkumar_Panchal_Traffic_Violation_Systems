@@ -1,0 +1,6 @@
+frame,violation_proxy,slot_completeness,timestamp_available,entity_identifiable,contradiction,correct_explanation_proxy,rule_text,weather,scene,timeofday
+b1c66a42-6f7d68ca.jpg,LC,0.8333333333333334,False,True,False,True,vehicle + solid-lane evidence n=10,overcast,city street,daytime
+b1c81faa-3df17267.jpg,LC,0.8333333333333334,False,True,False,True,vehicle + solid-lane evidence n=6,clear,highway,night
+b1c9c847-3bda4659.jpg,LC,0.6666666666666666,False,True,False,False,vehicle + solid-lane evidence n=3,undefined,city street,daytime
+b1cd1e94-549d0bfe.jpg,LC,0.6666666666666666,False,True,False,False,vehicle + solid-lane evidence n=6,undefined,city street,daytime
+b1ceb32e-813f84b2.jpg,LC,0.6666666666666666,False,True,False,False,vehicle + solid-lane evidence n=8,undefined,tunnel,night
